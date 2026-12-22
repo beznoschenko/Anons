@@ -1,4 +1,4 @@
-// Звідки кнопка «Оновити» бере книжки. Якщо сайт живе не на GitHub Pages, постав повну адресу:
+// Звідки сайт бере книжки. Якщо сайт живе не на GitHub Pages, постав повну адресу:
 // https://raw.githubusercontent.com/<логін>/<репозиторій>/main/books.json
 const BOOKS_URL = 'books.json';
 
@@ -23,15 +23,8 @@ window.claude = (() => {
   const pull = async () => {
     const r = await fetch(BOOKS_URL, { cache: 'no-store' });
     if (!r.ok) throw Error(r.status);
-    const next = await r.json(), old = base;
-    base = next;
+    base = await r.json();
     emit();
-    const ids = Object.keys(next);
-    return {
-      added: ids.filter(i => !old[i]).length,
-      changed: ids.filter(i => old[i] && JSON.stringify(old[i]) !== JSON.stringify(next[i])).length,
-      removed: Object.keys(old).filter(i => !next[i]).length,
-    };
   };
   const doc = path => {
     const id = path.split('/')[1];
@@ -43,6 +36,8 @@ window.claude = (() => {
       delete: async () => put(id, null),
     };
   };
-  const db = { doc, pull, collection: () => ({ onSnapshot: (ok, bad) => { cb = ok; pull().catch(bad); } }) };
+  const db = { doc, collection: () => ({ onSnapshot: (ok, bad) => { cb = ok; pull().catch(bad); } }) };
+  // Сайт, відкритий з минулого разу, підтягує нові книжки, щойно до нього повернулися.
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) pull().catch(() => {}); });
   return { use: async name => name === 'db' ? db : null };
 })();
