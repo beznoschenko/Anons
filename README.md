@@ -34,7 +34,7 @@
 ```json
 "book-id": {
   "title": "Назва", "author": "Автор", "publisher": "Видавництво",
-  "month": 3, "whenText": "15 березня", "note": "", "source": "https://…",
+  "month": 3, "whenText": "15 березня", "price": "385 грн, потім 450 грн", "note": "", "source": "https://…",
   "want": false, "cover": "covers2/book-id.jpg"
 }
 ```

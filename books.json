@@ -226,7 +226,8 @@
   "title": "Спін",
   "want": false,
   "whenText": "26 січня",
-  "cover": "covers1/k100.jpg"
+  "cover": "covers1/k100.jpg",
+  "price": "639 грн, потім 799 грн"
  },
  "k101": {
   "author": "Макс Брукс",
@@ -237,7 +238,8 @@
   "title": "Світова війна проти зомбі",
   "want": false,
   "whenText": "16 лютого",
-  "cover": "covers1/k101.jpg"
+  "cover": "covers1/k101.jpg",
+  "price": "479 грн, потім 599 грн"
  },
  "k102": {
   "author": "Дж. Вервейкі, К. Мастроп’єтро, Ф. Міщевич",
@@ -248,7 +250,8 @@
   "title": "Зомбі в західній культурі",
   "want": false,
   "whenText": "",
-  "cover": "covers1/k102.jpg"
+  "cover": "covers1/k102.jpg",
+  "price": "299 грн, потім 350 грн"
  },
  "k103": {
   "author": "Бонні Макберд",
@@ -259,7 +262,8 @@
   "title": "Шерлок Голмс і невгамовні привиди",
   "want": false,
   "whenText": "15 лютого",
-  "cover": "covers1/k103.jpg"
+  "cover": "covers1/k103.jpg",
+  "price": "441 грн, потім 490 грн"
  },
  "k104": {
   "author": "Джейсон Шраєр",
@@ -270,7 +274,8 @@
   "title": "Кров, піт і пікселі",
   "want": false,
   "whenText": "19 січня",
-  "cover": "covers1/k104.jpg"
+  "cover": "covers1/k104.jpg",
+  "price": "342 грн, потім 360 грн"
  },
  "k105": {
   "author": "Роберт Бриндза",
@@ -281,7 +286,8 @@
   "title": "Смертельні таємниці",
   "want": false,
   "whenText": "26 січня",
-  "cover": "covers1/k105.jpg"
+  "cover": "covers1/k105.jpg",
+  "price": "399 грн, потім 420 грн"
  },
  "k106": {
   "author": "Френсіс Скотт Фіцджеральд",
@@ -292,7 +298,8 @@
   "title": "Великий Ґетсбі",
   "want": false,
   "whenText": "5 лютого",
-  "cover": "covers1/k106.jpg"
+  "cover": "covers1/k106.jpg",
+  "price": "209 грн, потім 220 грн"
  },
  "k107": {
   "author": "М. Р. Кері",
@@ -303,7 +310,8 @@
   "title": "Дівчинка з усіма дарами",
   "want": false,
   "whenText": "",
-  "cover": "covers1/k107.jpg"
+  "cover": "covers1/k107.jpg",
+  "price": "495 грн, потім 590 грн"
  },
  "k108": {
   "author": "Люсі Стідс",
@@ -314,7 +322,8 @@
   "title": "Художниця",
   "want": false,
   "whenText": "16 січня",
-  "cover": "covers1/k108.jpg"
+  "cover": "covers1/k108.jpg",
+  "price": "485 грн, потім 570 грн"
  },
  "k109": {
   "author": "Верґілій",
@@ -325,7 +334,8 @@
   "title": "Буколіки. Георгіки. Малі поеми",
   "want": false,
   "whenText": "16 січня",
-  "cover": "covers1/k109.jpg"
+  "cover": "covers1/k109.jpg",
+  "price": "460 грн, потім 550 грн"
  },
  "k11": {
   "author": "Брендон Сандерсон",
@@ -346,7 +356,8 @@
   "title": "Палай, мечу!",
   "want": false,
   "whenText": "9 лютого",
-  "cover": "covers1/k110.jpg"
+  "cover": "covers1/k110.jpg",
+  "price": "493 грн, потім 580 грн"
  },
  "k111": {
   "author": "Льов Ян",
@@ -357,7 +368,8 @@
   "title": "Сироти з Марса",
   "want": false,
   "whenText": "10 березня",
-  "cover": "covers1/k111.jpg"
+  "cover": "covers1/k111.jpg",
+  "price": "559 грн, потім 621 грн"
  },
  "k112": {
   "author": "Лі Чайлд, Ендрю Чайлд",
@@ -368,7 +380,8 @@
   "title": "Без плану Б",
   "want": false,
   "whenText": "орієнтовно кінець січня",
-  "cover": "covers1/k112.jpg"
+  "cover": "covers1/k112.jpg",
+  "price": "594 грн, потім 625 грн"
  },
  "k113": {
   "author": "Андреа Кларк",
@@ -815,7 +828,8 @@
   "title": "Місто чудес",
   "want": false,
   "whenText": "1 січня",
-  "cover": "covers1/k31.jpg"
+  "cover": "covers1/k31.jpg",
+  "price": "578 грн, потім 680 грн"
  },
  "k32": {
   "author": "Роберт Джексон Беннетт",
@@ -990,7 +1004,8 @@
   "source": "https://t.me/npzbvnkngchtn/26197",
   "title": "П’ять американських п’єс в одній книжці",
   "want": false,
-  "whenText": "2027"
+  "whenText": "2027",
+  "price": "850 грн"
  },
  "k47": {
   "author": "Сінклер Льюїс",
@@ -1001,7 +1016,8 @@
   "title": "У нас такого не трапиться",
   "want": false,
   "whenText": "",
-  "cover": "covers2/k47.jpg"
+  "cover": "covers2/k47.jpg",
+  "price": "360 грн, потім 450 грн"
  },
  "k48": {
   "author": "Вільям Фолкнер",
@@ -1061,13 +1077,14 @@
  "k52": {
   "author": "Оскар Вайлд",
   "month": 0,
-  "note": "Серія світової класики «Роза вітрів». Обкладинка поки в ескізі.",
+  "note": "Серія світової класики «Роза вітрів». Переклад Олени Ломакіної. Передзамовлення відкрите.",
   "publisher": "Атена",
-  "source": "https://t.me/pblshr/4869",
+  "source": "https://atenabooks.com/product:portret_doriana_greya_oskar_vayld",
   "title": "Портрет Доріана Ґрея",
   "want": false,
   "whenText": "2027",
-  "cover": "covers2/k52.jpg"
+  "cover": "covers2/k52.jpg",
+  "price": "359 грн, потім 419 грн"
  },
  "k53": {
   "author": "",
@@ -1119,7 +1136,8 @@
   "title": "Чаликушу",
   "want": false,
   "whenText": "15 січня",
-  "cover": "covers2/k57.jpg"
+  "cover": "covers2/k57.jpg",
+  "price": "385 грн, потім 450 грн"
  },
  "k58": {
   "author": "Лариса Рудак",
@@ -1130,7 +1148,8 @@
   "title": "Нетрі",
   "want": false,
   "whenText": "орієнтовно лютий",
-  "cover": "covers2/k58.jpg"
+  "cover": "covers2/k58.jpg",
+  "price": "409 грн, потім 449 грн"
  },
  "k59": {
   "author": "Джеймс Клавелл",
@@ -1141,7 +1160,8 @@
   "title": "Ґайджін",
   "want": false,
   "whenText": "",
-  "cover": "covers2/k59.jpg"
+  "cover": "covers2/k59.jpg",
+  "price": "1260 грн, потім 1400 грн"
  },
  "k6": {
   "author": "Юлія Ферн",
@@ -1162,7 +1182,8 @@
   "title": "Згарок у темряві. Моє життя в науці",
   "want": false,
   "whenText": "",
-  "cover": "covers2/k60.jpg"
+  "cover": "covers2/k60.jpg",
+  "price": "599 грн"
  },
  "k61": {
   "author": "Ольга Кобилянська",
@@ -1173,7 +1194,8 @@
   "title": "Некультурна. Гуцульська проза",
   "want": false,
   "whenText": "31 січня",
-  "cover": "covers2/k61.jpg"
+  "cover": "covers2/k61.jpg",
+  "price": "480 грн, потім 580 грн"
  },
  "k62": {
   "author": "Карен Бліксен",
@@ -1184,7 +1206,8 @@
   "title": "Прощання з Африкою",
   "want": false,
   "whenText": "",
-  "cover": "covers2/k62.jpg"
+  "cover": "covers2/k62.jpg",
+  "price": "620 грн, потім 720 грн"
  },
  "k63": {
   "author": "Фонда Лі",
@@ -1195,7 +1218,8 @@
   "title": "Нефритова спадщина",
   "want": false,
   "whenText": "орієнтовно лютий",
-  "cover": "covers2/k63.jpg"
+  "cover": "covers2/k63.jpg",
+  "price": "792 грн, потім 990 грн"
  },
  "k64": {
   "author": "Йоанна В. Ґайзлер",
@@ -1206,7 +1230,8 @@
   "title": "Некровет. Догляд за (не)оживленими тваринами",
   "want": false,
   "whenText": "",
-  "cover": "covers2/k64.jpg"
+  "cover": "covers2/k64.jpg",
+  "price": "312 грн, потім 390 грн"
  },
  "k65": {
   "author": "Абрагам Верґіс",
@@ -1217,7 +1242,8 @@
   "title": "Розсічення Стоуна",
   "want": false,
   "whenText": "передзамовлення до 29 січня",
-  "cover": "covers2/k65.jpg"
+  "cover": "covers2/k65.jpg",
+  "price": "799 грн, потім 1000 грн"
  },
  "k66": {
   "author": "Л. Дж. Сміт",
@@ -1228,7 +1254,8 @@
   "title": "Щоденники вампіра. Пробудження",
   "want": false,
   "whenText": "15 січня",
-  "cover": "covers2/k66.jpg"
+  "cover": "covers2/k66.jpg",
+  "price": "399 грн, потім 500 грн"
  },
  "k67": {
   "author": "Енн Райс",
@@ -1239,7 +1266,8 @@
   "title": "Інтерв’ю з вампіром",
   "want": false,
   "whenText": "26 березня",
-  "cover": "covers2/k67.jpg"
+  "cover": "covers2/k67.jpg",
+  "price": "599 грн, потім 750 грн"
  },
  "k68": {
   "author": "Укецу",
@@ -1250,7 +1278,8 @@
   "title": "Химерні будинки",
   "want": false,
   "whenText": "15 березня",
-  "cover": "covers2/k68.jpg"
+  "cover": "covers2/k68.jpg",
+  "price": "399 грн, потім 500 грн"
  },
  "k69": {
   "author": "Сергій Стерненко",
@@ -1261,7 +1290,8 @@
   "title": "Дроноцентризм",
   "want": false,
   "whenText": "кінець лютого",
-  "cover": "covers2/k69.jpg"
+  "cover": "covers2/k69.jpg",
+  "price": "650 грн"
  },
  "k7": {
   "author": "Агата Крісті",
@@ -1281,8 +1311,9 @@
   "source": "https://t.me/knyzkove_zhyttya/12672",
   "title": "Вийти за периметр",
   "want": false,
-  "whenText": "початок січня",
-  "cover": "covers2/k70.jpg"
+  "whenText": "уже в продажу",
+  "cover": "covers2/k70.jpg",
+  "price": "499 грн"
  },
  "k71": {
   "author": "Ханна Мерер",
@@ -1293,7 +1324,8 @@
   "title": "Спільниця лиходія",
   "want": false,
   "whenText": "5 січня",
-  "cover": "covers2/k71.jpg"
+  "cover": "covers2/k71.jpg",
+  "price": "466 грн, потім 549 грн"
  },
  "k72": {
   "author": "Джейн Остін",
@@ -1304,7 +1336,8 @@
   "title": "Гордість і упередження",
   "want": false,
   "whenText": "31 січня",
-  "cover": "covers2/k72.jpg"
+  "cover": "covers2/k72.jpg",
+  "price": "424 грн, потім 499 грн"
  },
  "k73": {
   "author": "Ірина Рудзік",
@@ -1315,7 +1348,8 @@
   "title": "Правило Великої Ведмедиці",
   "want": false,
   "whenText": "",
-  "cover": "covers2/k73.jpg"
+  "cover": "covers2/k73.jpg",
+  "price": "490 грн, потім 580 грн"
  },
  "k74": {
   "author": "Олена Карпенко",
@@ -1325,7 +1359,8 @@
   "source": "https://www.orlando.ua/books-page/hranytelka-stin-olena-karpenko",
   "title": "Хранителька стін",
   "want": false,
-  "whenText": ""
+  "whenText": "",
+  "price": "440 грн, потім 550 грн"
  },
  "k75": {
   "author": "Брендон Сандерсон",
@@ -1336,7 +1371,8 @@
   "title": "Герой віків",
   "want": false,
   "whenText": "початок 2027",
-  "cover": "covers2/k75.jpg"
+  "cover": "covers2/k75.jpg",
+  "price": "870 грн, потім 990 грн"
  },
  "k76": {
   "author": "Бром",
@@ -1347,7 +1383,8 @@
   "title": "Крампус, Владар Юлю",
   "want": false,
   "whenText": "початок 2027",
-  "cover": "covers2/k76.jpg"
+  "cover": "covers2/k76.jpg",
+  "price": "630 грн, потім 720 грн"
  },
  "k77": {
   "author": "Ґлен Кук",
@@ -1358,7 +1395,8 @@
   "title": "Біла троянда",
   "want": false,
   "whenText": "2027",
-  "cover": "covers2/k77.jpg"
+  "cover": "covers2/k77.jpg",
+  "price": "630 грн, потім 720 грн"
  },
  "k78": {
   "author": "Т. Кінгфішер",
@@ -1369,7 +1407,8 @@
   "title": "Baldur’s Gate 3: Астаріон",
   "want": false,
   "whenText": "літо 2027",
-  "cover": "covers2/k78.jpg"
+  "cover": "covers2/k78.jpg",
+  "price": "585 грн, потім 650 грн"
  },
  "k79": {
   "author": "Magica Quartet, Ханокаґе",
@@ -1380,7 +1419,8 @@
   "title": "Дівчинка-чарівниця Мадока Маґіка",
   "want": false,
   "whenText": "весна 2027",
-  "cover": "covers2/k79.jpg"
+  "cover": "covers2/k79.jpg",
+  "price": "315 грн, потім 350 грн"
  },
  "k8": {
   "author": "Агата Крісті",
@@ -1401,7 +1441,8 @@
   "title": "Книга свят",
   "want": false,
   "whenText": "весна 2027",
-  "cover": "covers2/k80.jpg"
+  "cover": "covers2/k80.jpg",
+  "price": "900 грн"
  },
  "k81": {
   "author": "Даррок і Майкл Патнеми",
@@ -1412,7 +1453,8 @@
   "title": "Квіти. Теорія кольору",
   "want": false,
   "whenText": "",
-  "cover": "covers2/k81.jpg"
+  "cover": "covers2/k81.jpg",
+  "price": "740 грн, потім 920 грн"
  },
  "k82": {
   "author": "Джудіт Вестон",
@@ -1423,7 +1465,8 @@
   "title": "Режисура акторів",
   "want": false,
   "whenText": "",
-  "cover": "covers2/k82.jpg"
+  "cover": "covers2/k82.jpg",
+  "price": "470 грн, потім 590 грн"
  },
  "k83": {
   "author": "Алекс Росс",
@@ -1434,7 +1477,8 @@
   "title": "А далі шум. Слухаючи двадцяте століття",
   "want": false,
   "whenText": "",
-  "cover": "covers2/k83.jpg"
+  "cover": "covers2/k83.jpg",
+  "price": "620 грн, потім 770 грн"
  },
  "k84": {
   "author": "Ерік Карпелес",
@@ -1445,7 +1489,8 @@
   "title": "Картини Пруста",
   "want": false,
   "whenText": "",
-  "cover": "covers2/k84.jpg"
+  "cover": "covers2/k84.jpg",
+  "price": "630 грн, потім 790 грн"
  },
  "k85": {
   "author": "Ясунарі Кавабата",
@@ -1456,7 +1501,8 @@
   "title": "Давня столиця",
   "want": false,
   "whenText": "",
-  "cover": "covers2/k85.jpg"
+  "cover": "covers2/k85.jpg",
+  "price": "530 грн, потім 640 грн"
  },
  "k86": {
   "author": "Ясунарі Кавабата",
@@ -1467,7 +1513,8 @@
   "title": "Стугін гори",
   "want": false,
   "whenText": "",
-  "cover": "covers2/k86.jpg"
+  "cover": "covers2/k86.jpg",
+  "price": "615 грн, потім 720 грн"
  },
  "k87": {
   "author": "Гіларі Мантел",
@@ -1478,7 +1525,8 @@
   "title": "Вісім місяців на вулиці Гази",
   "want": false,
   "whenText": "",
-  "cover": "covers2/k87.jpg"
+  "cover": "covers2/k87.jpg",
+  "price": "700 грн, потім 820 грн"
  },
  "k88": {
   "author": "Енді Воргол",
@@ -1489,7 +1537,8 @@
   "title": "Філософія Енді Воргола. Від Ей до Бі і навпаки",
   "want": false,
   "whenText": "",
-  "cover": "covers2/k88.jpg"
+  "cover": "covers2/k88.jpg",
+  "price": "620 грн, потім 730 грн"
  },
  "k89": {
   "author": "Арета Ковальська",
@@ -1500,7 +1549,8 @@
   "title": "Забута Галичина",
   "want": false,
   "whenText": "",
-  "cover": "covers2/k89.jpg"
+  "cover": "covers2/k89.jpg",
+  "price": "1580 грн, потім 1860 грн"
  },
  "k9": {
   "author": "Робін Гобб",
@@ -1521,7 +1571,8 @@
   "title": "Демостен. Захисник демократії",
   "want": false,
   "whenText": "",
-  "cover": "covers2/k90.jpg"
+  "cover": "covers2/k90.jpg",
+  "price": "450 грн, потім 530 грн"
  },
  "k91": {
   "author": "Томас Совелл",
@@ -1532,7 +1583,8 @@
   "title": "Основи економіки",
   "want": false,
   "whenText": "",
-  "cover": "covers2/k91.jpg"
+  "cover": "covers2/k91.jpg",
+  "price": "840 грн, потім 990 грн"
  },
  "k92": {
   "author": "Герберт Макмастер",
@@ -1543,7 +1595,8 @@
   "title": "Війна всередині Білого дому",
   "want": false,
   "whenText": "",
-  "cover": "covers2/k92.jpg"
+  "cover": "covers2/k92.jpg",
+  "price": "586 грн, потім 690 грн"
  },
  "k93": {
   "author": "Барбара Такман",
@@ -1554,7 +1607,8 @@
   "title": "Парад глупоти",
   "want": false,
   "whenText": "",
-  "cover": "covers2/k93.jpg"
+  "cover": "covers2/k93.jpg",
+  "price": "670 грн, потім 790 грн"
  },
  "k94": {
   "author": "Стівен Вітт",
@@ -1565,7 +1619,8 @@
   "title": "Мисляча машина",
   "want": false,
   "whenText": "",
-  "cover": "covers2/k94.jpg"
+  "cover": "covers2/k94.jpg",
+  "price": "585 грн, потім 690 грн"
  },
  "k95": {
   "author": "Макс Кідрук",
@@ -1576,7 +1631,8 @@
   "title": "Зазирни у мої сни",
   "want": false,
   "whenText": "",
-  "cover": "covers2/k95.jpg"
+  "cover": "covers2/k95.jpg",
+  "price": "399 грн, потім 499 грн"
  },
  "k96": {
   "author": "Діана Слонченко",
@@ -1587,7 +1643,8 @@
   "title": "Нотатки стюардеси. Whiskey. Tango. Foxtrot",
   "want": false,
   "whenText": "",
-  "cover": "covers2/k96.jpg"
+  "cover": "covers2/k96.jpg",
+  "price": "395 грн"
  },
  "k97": {
   "author": "Андрій Домаранський",
@@ -1598,7 +1655,8 @@
   "title": "Кропивницький. Острів в океані зерна",
   "want": false,
   "whenText": "",
-  "cover": "covers2/k97.jpg"
+  "cover": "covers2/k97.jpg",
+  "price": "565 грн"
  },
  "k98": {
   "author": "Ганнс Гайнц Еверс",
@@ -1609,7 +1667,8 @@
   "title": "Альрауне",
   "want": false,
   "whenText": "",
-  "cover": "covers2/k98.jpg"
+  "cover": "covers2/k98.jpg",
+  "price": "464 грн, потім 580 грн"
  },
  "k99": {
   "author": "Данило Клочко",
@@ -1620,7 +1679,8 @@
   "title": "Могили царів",
   "want": false,
   "whenText": "5 січня",
-  "cover": "covers2/k99.jpg"
+  "cover": "covers2/k99.jpg",
+  "price": "639 грн, потім 799 грн"
  },
  "urbino-lazary": {
   "author": "Неліо Бідерманн",
