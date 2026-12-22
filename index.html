@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="uk"><head><meta charset="utf-8">
+<title>Книжкові анонси 2027</title>
+<meta name="claude:search" content="Каталог анонсів книжок на 2027 рік: полиця з дванадцяти місяців, де корінці показують книжки місяця, і список під нею. Тут шукають книжки, фільтрують за видавництвом і місяцем, позначають бажані, додають обкладинки і редагують записи. Жовта полиця з кольоровими корінцями. Book release tracker, wishlist, календар новинок.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geologica:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1c1418);--ink:light-dark(#21141a,#f8eee6);--soft:light-dark(#6b5660,#c3b0b6);--line:light-dark(#e4dade,#46343c);--wall:light-dark(#ffc931,#5a2036);--wallink:light-dark(#21141a,#fff3dc);--board:light-dark(#21141a,#ffc931);--acc:light-dark(#c8213f,#ff8c8c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Geologica,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,48px) max(16px,calc((100vw - 1160px)/2))}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.05;font-weight:800;margin:0}
+h2{font-size:24px;line-height:1.2;margin:32px 0 4px}h3{font-size:18px;line-height:1.3;margin:0;overflow-wrap:anywhere}p{margin:0}
+button,input,select,textarea{font:inherit;color:inherit;min-height:44px;border-radius:6px;border:1.5px solid var(--line);background:var(--bg);padding:8px 14px;width:100%}
+button{width:auto;cursor:pointer;font-weight:600}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.main{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+#pull{background:none;border-color:currentColor}
+header{background:var(--wall);color:var(--wallink)}
+.top{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;margin-bottom:20px}
+#shelf{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));row-gap:16px}
+#shelf button{background:none;border:0;border-radius:0;color:inherit;padding:0;display:grid;grid-template-rows:112px auto;text-align:center;font-size:14px}
+.books{display:flex;align-items:flex-end;justify-content:center;gap:2px;padding:0 6px;border-bottom:9px solid var(--board);overflow:hidden}
+.books i{flex:0 1 15px;border-radius:2px 2px 0 0;box-shadow:inset -3px 0 #0003,inset 2px 0 #fff4}
+#shelf span:last-child{padding:6px 2px}
+#shelf [aria-pressed=true] span:last-child{background:var(--board);color:var(--wall)}
+@media(max-width:560px){#shelf{grid-template-columns:repeat(4,minmax(0,1fr))}#shelf button{grid-template-rows:76px auto;font-size:13px}}
+</style>
+<header class="band"><div class="top"><h1>Книжкові анонси 2027</h1><div class="row"><button id="pull" disabled>Оновити</button><button class="main" id="add" disabled>Додати книжку</button></div></div>
+<div id="shelf" role="group" aria-label="Фільтр за місяцем"></div></header>
+<style>
+main.band{padding-top:20px}
+.tools{display:grid;grid-template-columns:2fr 1.3fr auto;gap:10px}
+#want[aria-pressed=true]{background:var(--acc);color:var(--bg);border-color:var(--acc)}
+#info{color:var(--soft);margin-top:12px}
+article{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;padding:16px 0;border-bottom:1px solid var(--line)}
+article p{overflow-wrap:anywhere}.by,.note{color:var(--soft)}.when{color:var(--acc);font-weight:600}
+article.c{grid-template-columns:96px minmax(0,1fr) auto}.cover{width:96px;height:auto;display:block;border-radius:3px;box-shadow:0 2px 8px #0005}
+.act{display:flex;gap:8px;align-items:start}.act button{padding:8px 12px;font-size:14px}
+.act [aria-pressed=true]{color:var(--acc);border-color:var(--acc)}
+a{color:var(--acc)}
+#empty{padding:36px 0;max-width:34em}
+@media(max-width:600px){.tools{grid-template-columns:1fr auto}.tools #q{grid-column:1/-1}article{grid-template-columns:minmax(0,1fr)}article.c{grid-template-columns:96px minmax(0,1fr)}.c .cover{grid-row:span 2}}
+dialog{border:0;border-radius:10px;background:var(--bg);color:var(--ink);width:min(560px,calc(100vw - 24px));padding:22px}
+dialog::backdrop{background:#0009}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}form h2,.wide{grid-column:1/-1}form h2{margin:0}
+label{font-size:14px;font-weight:600}label>*{margin-top:4px;font-weight:400;font-size:16px}
+.row{display:flex;flex-wrap:wrap;gap:8px}#del{margin-left:auto;color:var(--acc)}
+</style>
+<main class="band">
+<div class="tools"><input id="q" type="search" placeholder="Назва, автор, видавництво" aria-label="Пошук"><select id="pub" aria-label="Видавництво"></select><button id="want" aria-pressed="false">Лише бажані</button></div>
+<p id="info" role="status">Завантажую…</p>
+<div id="empty" hidden><h2>Полиця поки порожня</h2><p>Не вдалося знайти книжки у books.json. Додай першу вручну кнопкою вгорі.</p></div>
+<div id="list"></div>
+</main>
+<dialog id="dlg" aria-labelledby="dt"><form id="f"><h2 id="dt">Нова книжка</h2>
+<label class="wide">Назва<input id="title" required></label>
+<label>Автор<input id="author"></label><label>Видавництво<input id="publisher" list="pubs"></label>
+<label>Місяць<select id="month"></select></label><label>Дата словами<input id="whenText" placeholder="15 березня, весна"></label>
+<label class="wide">Нотатка<textarea id="note" rows="3" placeholder="Жанр, серія, передзамовлення"></textarea></label>
+<label class="wide">Посилання на анонс<input id="source" type="url" placeholder="https://"></label>
+<label class="wide" id="coverRow" hidden>Обкладинка<input id="cover" type="file" accept="image/jpeg,image/png,image/webp"></label>
+<p id="err" class="wide" role="alert" hidden></p>
+<div class="row wide"><button class="main" id="save">Зберегти</button><button type="button" id="cancel">Скасувати</button><button type="button" id="del">Видалити</button></div>
+</form><datalist id="pubs"></datalist></dialog>
+<script src="local.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i),M=['Січень','Лютий','Березень','Квітень','Травень','Червень','Липень','Серпень','Вересень','Жовтень','Листопад','Грудень'],
+C=['#c8213f','#1f5fbf','#fff4e0','#e8641b','#7a2a5c','#12806f','#f09ab0'],F=['title','author','publisher','month','whenText','note','source'],
+esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),
+mon=b=>+b.month>=1&&+b.month<=12?+b.month:0,uk=(a,b)=>String(a||'').localeCompare(String(b||''),'uk');
+const src=c=>esc(new URL(c,new URL(BOOKS_URL,location.href)).href);
+let db,assets,books=[],month=null,want=false,edit=null,loaded=false;
+$('month').innerHTML='<option value="0">Невідомо</option>'+M.map((m,i)=>`<option value="${i+1}">${m}</option>`).join('');
+
+function draw(){
+  const foc=document.activeElement?.dataset?.k;
+  $('shelf').innerHTML=M.map((m,i)=>{const b=books.filter(x=>mon(x)===i+1);
+    return `<button data-k="m${i+1}" data-m="${i+1}" aria-pressed="${month===i+1}" aria-label="${m}, книжок: ${b.length}"><span class="books">${b.slice(0,12).map((x,j)=>`<i style="height:${62+(String(x.title).length*7+j*5)%36}%;background:${C[(i*2+j)%C.length]}"></i>`).join('')}</span><span>${m}${b.length?' '+b.length:''}</span></button>`}).join('');
+  const pubs=[...new Set(books.map(b=>b.publisher).filter(Boolean))].sort(uk),cur=$('pub').value;
+  $('pubs').innerHTML=pubs.map(p=>`<option value="${esc(p)}">`).join('');
+  $('pub').innerHTML='<option value="">Усі видавництва</option>'+pubs.map(p=>`<option>${esc(p)}</option>`).join('');
+  $('pub').value=pubs.includes(cur)?cur:'';
+  const q=$('q').value.trim().toLowerCase(),p=$('pub').value;
+  const v=books.filter(b=>(month===null||mon(b)===month)&&(!p||b.publisher===p)&&(!want||b.want)&&(!q||[b.title,b.author,b.publisher,b.note].join(' ').toLowerCase().includes(q)));
+  const S=[['Початок року',/^(початок|зима)/i],['Весна',/^весна/i],['Перше півріччя',/півріч/i],['Літо',/^літо/i],['Осінь і зима',/^осінь/i],['Місяць ще невідомий',/./]],sec=b=>mon(b)||13+Math.max(0,S.findIndex(s=>s[1].test(b.whenText||'?')));
+  $('list').innerHTML=[...Array(18).keys()].map(m=>m+1).map(m=>{
+    const g=v.filter(b=>sec(b)===m).sort((a,b)=>(parseInt(a.whenText)||99)-(parseInt(b.whenText)||99)||uk(a.title,b.title));
+    return g.length?`<section><h2>${m<13?M[m-1]:S[m-13][0]}</h2>${g.map(b=>`<article${b.cover?' class="c"':''}>${b.cover?`<img class="cover" src="${src(b.cover)}" alt="Обкладинка: ${esc(b.title)}" loading="lazy">`:''}<div><h3>${esc(b.title)}</h3><p class="by">${[b.author,b.publisher].filter(Boolean).map(esc).join(', ')}</p>${b.whenText?`<p class="when">${esc(b.whenText)}</p>`:''}${b.note?`<p class="note">${esc(b.note)}</p>`:''}${/^https:\/\//.test(b.source)?`<p><a href="${esc(b.source)}" target="_blank" rel="noopener">Анонс</a></p>`:''}</div><div class="act"><button data-k="w${esc(b.id)}" data-w="${esc(b.id)}" aria-pressed="${!!b.want}">${b.want?'★ Хочу':'☆ Хочу'}</button><button data-k="e${esc(b.id)}" data-e="${esc(b.id)}">Змінити</button></div></article>`).join('')}</section>`:''}).join('');
+  if(loaded){$('empty').hidden=!!books.length;$('info').textContent=!books.length?'':v.length===books.length?`Усього книжок: ${books.length}`:v.length?`Показано ${v.length} із ${books.length}`:'За цими фільтрами нічого немає'}
+  if(foc)[...document.querySelectorAll('[data-k]')].find(e=>e.dataset.k===foc)?.focus();
+}
+function open(b,vals){
+  edit=b?.id||null;$('dt').textContent=edit?'Змінити книжку':'Нова книжка';
+  F.forEach(k=>$(k).value=(vals||b||{})[k]??(k==='month'?month||0:''));
+  $('cover').value='';$('del').hidden=!edit;$('del').textContent='Видалити';$('err').hidden=true;$('save').disabled=false;
+  if(!$('dlg').open)$('dlg').showModal();
+}
+const fail=()=>{$('err').textContent='Не вдалося зберегти. Перевір інтернет і спробуй ще раз.';$('err').hidden=false;$('save').disabled=false};
+$('add').onclick=()=>open();$('cancel').onclick=()=>$('dlg').close();
+$('f').onsubmit=async e=>{e.preventDefault();$('save').disabled=true;
+  const d=Object.fromEntries(F.map(k=>[k,$(k).value.trim()]));d.month=+d.month;
+  try{const c=$('cover').files[0];if(c)d.cover=(await assets.upload(c)).id;
+    edit?await db.doc('books/'+edit).update(d):await db.doc('books/'+crypto.randomUUID()).set({...d,want:false});$('dlg').close()}catch{fail()}};
+$('del').onclick=async()=>{if($('del').textContent==='Видалити'){$('del').textContent='Точно видалити?';return}
+  try{await db.doc('books/'+edit).delete();$('dlg').close()}catch{fail()}};
+$('shelf').onclick=e=>{const b=e.target.closest('[data-m]');if(b){month=month===+b.dataset.m?null:+b.dataset.m;draw()}};
+$('list').onclick=async e=>{const w=e.target.closest('[data-w]'),x=e.target.closest('[data-e]');
+  if(x)open(books.find(b=>b.id===x.dataset.e));
+  if(w&&!w.disabled){w.disabled=true;try{await db.doc('books/'+w.dataset.w).update({want:!books.find(b=>b.id===w.dataset.w).want})}catch{$('info').textContent='Не вдалося зберегти позначку'}w.disabled=false}};
+$('want').onclick=()=>{want=!want;$('want').setAttribute('aria-pressed',want);draw()};
+$('pull').onclick=async()=>{$('pull').disabled=true;$('pull').textContent='Оновлюю…';let t;
+  try{const n=await db.pull();t=n.added||n.changed||n.removed?`Нових: ${n.added}, змінених: ${n.changed}, прибраних: ${n.removed}`:'Нових анонсів немає'}catch{t='Не вдалося оновити. Перевір інтернет.'}
+  $('info').textContent=t;$('pull').textContent='Оновити';$('pull').disabled=false};
+$('q').oninput=draw;$('pub').onchange=draw;
+draw();
+const hot=window.claude?.hot;
+hot?.snapshot?.(()=>({month,want,q:$('q').value,form:$('dlg').open?{id:edit,vals:Object.fromEntries(F.map(k=>[k,$(k).value]))}:null}));
+const start=async s=>{
+  if(s?.q)$('q').value=s.q;if(s?.month)month=s.month;if(s?.want)$('want').click();
+  if(s?.form)open(s.form.id?{id:s.form.id}:null,s.form.vals);
+  const bad=()=>{if(!loaded)$('info').textContent='Не вдалося завантажити books.json. Відкривай сторінку через сайт, а не як файл з диска.'},t=setTimeout(bad,10000);
+  db=await window.claude?.use('db');if(!db){clearTimeout(t);return bad()}
+  $('add').disabled=$('pull').disabled=false;
+  window.claude.use('assets').then(a=>{assets=a;$('coverRow').hidden=!a});
+  db.collection('books').onSnapshot(n=>{clearTimeout(t);loaded=true;books=n.docs.map(d=>({...d.data(),id:d.id}));draw()},()=>{clearTimeout(t);bad()});
+};
+hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script></body></html>
