@@ -37,14 +37,15 @@ main.band{padding-top:20px}
 .tools{display:grid;grid-template-columns:2fr 1.3fr auto;gap:10px}
 #want[aria-pressed=true]{background:var(--acc);color:var(--bg);border-color:var(--acc)}
 #info{color:var(--soft);margin-top:12px}
-article{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;padding:16px 0;border-bottom:1px solid var(--line)}
+article{display:grid;grid-template-columns:96px minmax(0,1fr) auto;gap:4px 16px;padding:16px 0;border-bottom:1px solid var(--line)}
 article p{overflow-wrap:anywhere}.by,.note{color:var(--soft)}.when{color:var(--acc);font-weight:600}
-article.c{grid-template-columns:96px minmax(0,1fr) auto}.cover{width:96px;height:auto;display:block;border-radius:3px;box-shadow:0 2px 8px #0005}
+.cover{width:96px;height:auto;display:block;border-radius:3px;box-shadow:0 2px 8px #0005}
+.none{aspect-ratio:2/3;display:grid;place-items:center;background:radial-gradient(#4a2036,#1b0d14);color:#fff;font:700 76px/1 Georgia,'Times New Roman',serif;outline:1px solid #ffc931;outline-offset:-6px}
 .act{display:flex;gap:8px;align-items:start}.act button{padding:8px 12px;font-size:14px}
 .act [aria-pressed=true]{color:var(--acc);border-color:var(--acc)}
 a{color:var(--acc)}
 #empty{padding:36px 0;max-width:34em}
-@media(max-width:600px){.tools{grid-template-columns:1fr auto}.tools #q{grid-column:1/-1}article{grid-template-columns:minmax(0,1fr)}article.c{grid-template-columns:96px minmax(0,1fr)}.c .cover{grid-row:span 2}}
+@media(max-width:600px){.tools{grid-template-columns:1fr auto}.tools #q{grid-column:1/-1}article{grid-template-columns:96px minmax(0,1fr)}.cover{grid-row:span 2}}
 dialog{border:0;border-radius:10px;background:var(--bg);color:var(--ink);width:min(560px,calc(100vw - 24px));padding:22px}
 dialog::backdrop{background:#0009}
 form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}form h2,.wide{grid-column:1/-1}form h2{margin:0}
@@ -91,7 +92,7 @@ function draw(){
   const S=[['Початок року',/^(початок|зима)/i],['Весна',/^весна/i],['Перше півріччя',/півріч/i],['Літо',/^літо/i],['Осінь і зима',/^осінь/i],['Місяць ще невідомий',/./]],sec=b=>mon(b)||13+Math.max(0,S.findIndex(s=>s[1].test(b.whenText||'?')));
   $('list').innerHTML=[...Array(18).keys()].map(m=>m+1).map(m=>{
     const g=v.filter(b=>sec(b)===m).sort((a,b)=>(parseInt(a.whenText)||99)-(parseInt(b.whenText)||99)||uk(a.title,b.title));
-    return g.length?`<section><h2>${m<13?M[m-1]:S[m-13][0]}</h2>${g.map(b=>`<article${b.cover?' class="c"':''}>${b.cover?`<img class="cover" src="${src(b.cover)}" alt="Обкладинка: ${esc(b.title)}" loading="lazy">`:''}<div><h3>${esc(b.title)}</h3><p class="by">${[b.author,b.publisher].filter(Boolean).map(esc).join(', ')}</p>${b.whenText?`<p class="when">${esc(b.whenText)}</p>`:''}${b.note?`<p class="note">${esc(b.note)}</p>`:''}${/^https:\/\//.test(b.source)?`<p><a href="${esc(b.source)}" target="_blank" rel="noopener">Анонс</a></p>`:''}</div><div class="act"><button data-k="w${esc(b.id)}" data-w="${esc(b.id)}" aria-pressed="${!!b.want}">${b.want?'★ Хочу':'☆ Хочу'}</button><button data-k="e${esc(b.id)}" data-e="${esc(b.id)}">Змінити</button></div></article>`).join('')}</section>`:''}).join('');
+    return g.length?`<section><h2>${m<13?M[m-1]:S[m-13][0]}</h2>${g.map(b=>`<article>${b.cover?`<img class="cover" src="${src(b.cover)}" alt="Обкладинка: ${esc(b.title)}" loading="lazy">`:'<div class="cover none" aria-hidden="true">?</div>'}<div><h3>${esc(b.title)}</h3><p class="by">${[b.author,b.publisher].filter(Boolean).map(esc).join(', ')}</p>${b.whenText?`<p class="when">${esc(b.whenText)}</p>`:''}${b.note?`<p class="note">${esc(b.note)}</p>`:''}${/^https:\/\//.test(b.source)?`<p><a href="${esc(b.source)}" target="_blank" rel="noopener">Анонс</a></p>`:''}</div><div class="act"><button data-k="w${esc(b.id)}" data-w="${esc(b.id)}" aria-pressed="${!!b.want}">${b.want?'★ Хочу':'☆ Хочу'}</button><button data-k="e${esc(b.id)}" data-e="${esc(b.id)}">Змінити</button></div></article>`).join('')}</section>`:''}).join('');
   if(loaded){$('empty').hidden=!!books.length;$('info').textContent=!books.length?'':v.length===books.length?`Усього книжок: ${books.length}`:v.length?`Показано ${v.length} із ${books.length}`:'За цими фільтрами нічого немає'}
   if(foc)[...document.querySelectorAll('[data-k]')].find(e=>e.dataset.k===foc)?.focus();
 }
