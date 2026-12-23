@@ -1736,5 +1736,71 @@
   "want": false,
   "whenText": "2027",
   "cover": "covers2/urbino-sky-daddy.jpg"
+ },
+ "k132": {
+  "title": "The Trip to Echo Spring",
+  "author": "Олівія Ленґ",
+  "publisher": "Крапки",
+  "month": 0,
+  "whenText": "2027",
+  "note": "Нонфікшн про письменників і алкоголь. Українську назву ще не показали.",
+  "source": "https://www.instagram.com/p/DhTVNjegNRr/",
+  "want": false,
+  "cover": "covers2/k132.jpg"
+ },
+ "k133": {
+  "title": "Прощання з батьками",
+  "author": "Петер Вайс",
+  "publisher": "Крапки",
+  "month": 0,
+  "whenText": "2027",
+  "note": "Автобіографічна проза німецького письменника.",
+  "source": "https://www.instagram.com/p/DhTVNjegNRr/",
+  "want": false,
+  "cover": "covers2/k133.jpg"
+ },
+ "k134": {
+  "title": "Wise Blood",
+  "author": "Фланнері О’Коннор",
+  "publisher": "Крапки",
+  "month": 0,
+  "whenText": "2027",
+  "note": "Роман, класика південної готики. Українську назву ще не показали.",
+  "source": "https://www.instagram.com/p/DhTVNjegNRr/",
+  "want": false,
+  "cover": "covers2/k134.jpg"
+ },
+ "k135": {
+  "title": "A Good Man Is Hard to Find",
+  "author": "Фланнері О’Коннор",
+  "publisher": "Крапки",
+  "month": 0,
+  "whenText": "2027",
+  "note": "Збірка оповідань, класика південної готики. Українську назву ще не показали.",
+  "source": "https://www.instagram.com/p/DhTVNjegNRr/",
+  "want": false,
+  "cover": "covers2/k135.jpg"
+ },
+ "k136": {
+  "title": "An Elemental Thing",
+  "author": "Еліот Вайнберґер",
+  "publisher": "Крапки",
+  "month": 0,
+  "whenText": "2027",
+  "note": "Збірка есеїв. Українську назву ще не показали.",
+  "source": "https://www.instagram.com/p/DhTVNjegNRr/",
+  "want": false,
+  "cover": "covers2/k136.jpg"
+ },
+ "k137": {
+  "title": "The Original",
+  "author": "Нелл Стівенс",
+  "publisher": "Крапки",
+  "month": 0,
+  "whenText": "2027",
+  "note": "Роман про підробки й фальсифікаторів. Українську назву ще не показали.",
+  "source": "https://www.instagram.com/p/DhTVNjegNRr/",
+  "want": false,
+  "cover": "covers2/k137.jpg"
  }
 }
