@@ -34,7 +34,7 @@ header{background:var(--wall);color:var(--wallink)}
 <div id="shelf" role="group" aria-label="Фільтр за місяцем"></div></header>
 <style>
 main.band{padding-top:20px}
-.tools{display:grid;grid-template-columns:2fr 1.3fr auto;gap:10px}
+.tools{display:grid;grid-template-columns:2fr 1.3fr auto 1.1fr;gap:10px}
 #want[aria-pressed=true]{background:var(--acc);color:var(--bg);border-color:var(--acc)}
 #info{color:var(--soft);margin-top:12px}
 article{display:grid;grid-template-columns:96px minmax(0,1fr) auto;gap:4px 16px;padding:16px 0;border-bottom:1px solid var(--line)}
@@ -45,7 +45,7 @@ article p{overflow-wrap:anywhere}.by,.note{color:var(--soft)}.when{color:var(--a
 .act [aria-pressed=true]{color:var(--acc);border-color:var(--acc)}
 a{color:var(--acc)}
 #empty{padding:36px 0;max-width:34em}
-@media(max-width:600px){.tools{grid-template-columns:1fr auto}.tools #q{grid-column:1/-1}article{grid-template-columns:96px minmax(0,1fr)}.price{text-align:left}.cover{grid-row:span 2}}
+@media(max-width:600px){.tools{grid-template-columns:1fr auto}.tools #q,.tools #sort{grid-column:1/-1}article{grid-template-columns:96px minmax(0,1fr)}.price{text-align:left}.cover{grid-row:span 2}}
 dialog{border:0;border-radius:10px;background:var(--bg);color:var(--ink);width:min(560px,calc(100vw - 24px));padding:22px}
 dialog::backdrop{background:#0009}
 form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}form h2,.wide{grid-column:1/-1}form h2{margin:0}
@@ -53,7 +53,7 @@ label{font-size:14px;font-weight:600}label>*{margin-top:4px;font-weight:400;font
 .row{display:flex;flex-wrap:wrap;gap:8px}#del{margin-left:auto;color:var(--acc)}
 </style>
 <main class="band">
-<div class="tools"><input id="q" type="search" placeholder="Назва, автор, видавництво" aria-label="Пошук"><select id="pub" aria-label="Видавництво"></select><button id="want" aria-pressed="false">Лише бажані</button></div>
+<div class="tools"><input id="q" type="search" placeholder="Назва, автор, видавництво" aria-label="Пошук"><select id="pub" aria-label="Видавництво"></select><button id="want" aria-pressed="false">Лише бажані</button><select id="sort" aria-label="Сортування"><option value="">За місяцем виходу</option><option value="new">Останні додані</option></select></div>
 <p id="info" role="status">Завантажую…</p>
 <div id="empty" hidden><h2>Полиця поки порожня</h2><p>Не вдалося знайти книжки у books.json. Додай першу вручну кнопкою вгорі.</p></div>
 <div id="list"></div>
@@ -77,6 +77,8 @@ C=['#c8213f','#1f5fbf','#fff4e0','#e8641b','#7a2a5c','#12806f','#f09ab0'],F=['ti
 esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),
 mon=b=>+b.month>=1&&+b.month<=12?+b.month:0,uk=(a,b)=>String(a||'').localeCompare(String(b||''),'uk');
 const src=c=>esc(new URL(c,new URL(BOOKS_URL,location.href)).href);
+// Книжки без поля added: день узято з історії сховища, порядок у межах дня — за номером у id.
+const added=b=>{if(b.added)return b.added;const n=+/^k(\d+)$/.exec(b.id)?.[1]||0;return +new Date(2026,11,n>137?24:n>131?23:22)+n},day=b=>new Date(added(b)).toLocaleDateString('uk',{day:'numeric',month:'long'});
 let db,assets,books=[],month=null,want=false,edit=null,loaded=false;
 $('month').innerHTML='<option value="0">Невідомо</option>'+M.map((m,i)=>`<option value="${i+1}">${m}</option>`).join('');
 
@@ -91,9 +93,10 @@ function draw(){
   const q=$('q').value.trim().toLowerCase(),p=$('pub').value;
   const v=books.filter(b=>(month===null||mon(b)===month)&&(!p||b.publisher===p)&&(!want||b.want)&&(!q||[b.title,b.author,b.publisher,b.note].join(' ').toLowerCase().includes(q)));
   const S=[['Початок року',/^(початок|зима)/i],['Весна',/^весна/i],['Перше півріччя',/півріч/i],['Літо',/^літо/i],['Осінь і зима',/^осінь/i],['Місяць ще невідомий',/./]],sec=b=>mon(b)||13+Math.max(0,S.findIndex(s=>s[1].test(b.whenText||'?')));
-  $('list').innerHTML=[...Array(18).keys()].map(m=>m+1).map(m=>{
-    const g=v.filter(b=>sec(b)===m).sort((a,b)=>(parseInt(a.whenText)||99)-(parseInt(b.whenText)||99)||uk(a.title,b.title));
-    return g.length?`<section><h2>${m<13?M[m-1]:S[m-13][0]}</h2>${g.map(b=>`<article>${b.cover?`<img class="cover" src="${src(b.cover)}" alt="Обкладинка: ${esc(b.title)}" loading="lazy">`:'<div class="cover none" aria-hidden="true">?</div>'}<div><h3>${esc(b.title)}</h3><p class="by">${[b.author,b.publisher].filter(Boolean).map(esc).join(', ')}</p>${b.whenText?`<p class="when">${esc(b.whenText)}</p>`:''}${b.note?`<p class="note">${esc(b.note)}</p>`:''}${/^https:\/\//.test(b.source)?`<p><a href="${esc(b.source)}" target="_blank" rel="noopener">Анонс</a></p>`:''}</div><div class="act"><button data-k="w${esc(b.id)}" data-w="${esc(b.id)}" aria-pressed="${!!b.want}">${b.want?'★ Хочу':'☆ Хочу'}</button><button data-k="e${esc(b.id)}" data-e="${esc(b.id)}">Змінити</button>${b.price?`<p class="price">${esc(b.price).replace(/, (.*)/,'<br><small>$1</small>')}</p>`:''}</div></article>`).join('')}</section>`:''}).join('');
+  const fresh=$('sort').value==='new';if(fresh)v.sort((a,b)=>added(b)-added(a));
+  $('list').innerHTML=(fresh?[...new Set(v.map(day))]:[...Array(18).keys()].map(m=>m+1)).map(m=>{
+    const g=fresh?v.filter(b=>day(b)===m):v.filter(b=>sec(b)===m).sort((a,b)=>(parseInt(a.whenText)||99)-(parseInt(b.whenText)||99)||uk(a.title,b.title));
+    return g.length?`<section><h2>${fresh?'Додано '+m:m<13?M[m-1]:S[m-13][0]}</h2>${g.map(b=>`<article>${b.cover?`<img class="cover" src="${src(b.cover)}" alt="Обкладинка: ${esc(b.title)}" loading="lazy">`:'<div class="cover none" aria-hidden="true">?</div>'}<div><h3>${esc(b.title)}</h3><p class="by">${[b.author,b.publisher].filter(Boolean).map(esc).join(', ')}</p>${b.whenText?`<p class="when">${esc(b.whenText)}</p>`:''}${b.note?`<p class="note">${esc(b.note)}</p>`:''}${/^https:\/\//.test(b.source)?`<p><a href="${esc(b.source)}" target="_blank" rel="noopener">Анонс</a></p>`:''}</div><div class="act"><button data-k="w${esc(b.id)}" data-w="${esc(b.id)}" aria-pressed="${!!b.want}">${b.want?'★ Хочу':'☆ Хочу'}</button><button data-k="e${esc(b.id)}" data-e="${esc(b.id)}">Змінити</button>${b.price?`<p class="price">${esc(b.price).replace(/, (.*)/,'<br><small>$1</small>')}</p>`:''}</div></article>`).join('')}</section>`:''}).join('');
   if(loaded){$('empty').hidden=!!books.length;$('info').textContent=!books.length?'':v.length===books.length?`Усього книжок: ${books.length}`:v.length?`Показано ${v.length} із ${books.length}`:'За цими фільтрами нічого немає'}
   if(foc)[...document.querySelectorAll('[data-k]')].find(e=>e.dataset.k===foc)?.focus();
 }
@@ -108,7 +111,7 @@ $('add').onclick=()=>open();$('cancel').onclick=()=>$('dlg').close();
 $('f').onsubmit=async e=>{e.preventDefault();$('save').disabled=true;
   const d=Object.fromEntries(F.map(k=>[k,$(k).value.trim()]));d.month=+d.month;
   try{const c=$('cover').files[0];if(c)d.cover=(await assets.upload(c)).id;
-    edit?await db.doc('books/'+edit).update(d):await db.doc('books/'+crypto.randomUUID()).set({...d,want:false});$('dlg').close()}catch{fail()}};
+    edit?await db.doc('books/'+edit).update(d):await db.doc('books/'+crypto.randomUUID()).set({...d,want:false,added:Date.now()});$('dlg').close()}catch{fail()}};
 $('del').onclick=async()=>{if($('del').textContent==='Видалити'){$('del').textContent='Точно видалити?';return}
   try{await db.doc('books/'+edit).delete();$('dlg').close()}catch{fail()}};
 $('shelf').onclick=e=>{const b=e.target.closest('[data-m]');if(b){month=month===+b.dataset.m?null:+b.dataset.m;draw()}};
@@ -116,12 +119,12 @@ $('list').onclick=async e=>{const w=e.target.closest('[data-w]'),x=e.target.clos
   if(x)open(books.find(b=>b.id===x.dataset.e));
   if(w&&!w.disabled){w.disabled=true;try{await db.doc('books/'+w.dataset.w).update({want:!books.find(b=>b.id===w.dataset.w).want})}catch{$('info').textContent='Не вдалося зберегти позначку'}w.disabled=false}};
 $('want').onclick=()=>{want=!want;$('want').setAttribute('aria-pressed',want);draw()};
-$('q').oninput=draw;$('pub').onchange=draw;
+$('q').oninput=draw;$('pub').onchange=$('sort').onchange=draw;
 draw();
 const hot=window.claude?.hot;
-hot?.snapshot?.(()=>({month,want,q:$('q').value,form:$('dlg').open?{id:edit,vals:Object.fromEntries(F.map(k=>[k,$(k).value]))}:null}));
+hot?.snapshot?.(()=>({month,want,q:$('q').value,sort:$('sort').value,form:$('dlg').open?{id:edit,vals:Object.fromEntries(F.map(k=>[k,$(k).value]))}:null}));
 const start=async s=>{
-  if(s?.q)$('q').value=s.q;if(s?.month)month=s.month;if(s?.want)$('want').click();
+  if(s?.q)$('q').value=s.q;if(s?.sort)$('sort').value=s.sort;if(s?.month)month=s.month;if(s?.want)$('want').click();
   if(s?.form)open(s.form.id?{id:s.form.id}:null,s.form.vals);
   const bad=()=>{if(!loaded)$('info').textContent='Не вдалося завантажити books.json. Відкривай сторінку через сайт, а не як файл з диска.'},t=setTimeout(bad,10000);
   db=await window.claude?.use('db');if(!db){clearTimeout(t);return bad()}
