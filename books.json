@@ -3996,5 +3996,43 @@
   "source": "https://t.me/npzbvnkngchtn/26325",
   "want": false,
   "added": 1798144293662
+ },
+ "k327": {
+  "title": "Записки крокодила",
+  "author": "Цьов М’яодзінь",
+  "publisher": "Видавництво",
+  "month": 0,
+  "whenText": "2027, передпродаж у січні–лютому",
+  "note": "Культовий тайванський квір-роман. Обкладинка поки іноземна.",
+  "source": "https://www.instagram.com/p/DhU-Mo3mUhD/",
+  "want": false,
+  "added": 1798207470143,
+  "cover": "covers3/k327.jpg"
+ },
+ "k328": {
+  "title": "Про це говорять лише з кроликами",
+  "author": "Анна Хьоґлунд",
+  "publisher": "Видавництво",
+  "month": 2,
+  "whenText": "",
+  "note": "Ювілейне перевидання, наклад лімітований.",
+  "source": "https://www.instagram.com/p/DhNL8n4BqhS/",
+  "want": false,
+  "added": 1798207470142,
+  "price": "450 грн",
+  "cover": "covers3/k328.jpg"
+ },
+ "k329": {
+  "title": "Кома",
+  "author": "Дар’я Чайка",
+  "publisher": "Видавництво",
+  "month": 3,
+  "whenText": "",
+  "note": "Роман про студентське життя й кохання від авторки «Майже хороших хлопців». 490 грн — лише перші 100 примірників, далі ціна зростає.",
+  "source": "https://www.instagram.com/p/DgfDnFXiGS8/",
+  "want": false,
+  "added": 1798207470141,
+  "price": "490 грн, потім 790 грн",
+  "cover": "covers3/k329.jpg"
  }
 }
